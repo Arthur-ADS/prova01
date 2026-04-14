@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova01</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-2 p-4 border rounded">
+        <h1>Lista de Tarefas</h1>
+        <input type="text" id="tarefaInput" placeholder="Digite a tarefa" class="form-control">
+        <button onclick="adicionarTarefa()" class="btn btn-primary m-2">Adicionar Tarefa</button>
+        <ul id="listaTarefas" class="list-group"></ul>
+        <button onclick="exibirTarefas()" class="btn btn-secondary m-2">Exibir Tarefas</button>
+        <br>
+        <button onclick="limparTarefas()" class="btn btn-danger m-2">Limpar Tarefas</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
